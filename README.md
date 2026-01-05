@@ -1,4 +1,4 @@
-# Infocepts Data & AI - Document-Grounded Chat Application
+#askAI - Document-Grounded Chat Application
 
 An enterprise-grade Streamlit-based chat application that connects to Langflow to provide intelligent, document-grounded responses from policy PDFs, branded for Infocepts Data & AI.
 
@@ -95,4 +95,5 @@ Adjust the `call_langflow_api()` function in `app.py` to match your specific Lan
 - Modify `app.py` to adjust UI settings and Langflow API integration
 - Update `.env` for Langflow connection settings
 - Customize branding by updating CSS in `setup_css()` function
+
 
